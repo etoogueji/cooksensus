@@ -1,6 +1,6 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-A cooking recipe platform with a twist. Stay tuned!
+Innovative cooking recipe inquiring platform.
 
 ## Getting Started
 
